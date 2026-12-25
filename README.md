@@ -2,8 +2,9 @@
 
 Streams an audio input (scanner, USB sound card, mic) or the **monitor** of an output to a
 Broadcastify feed, in Broadcastify's recommended format: MP3, mono, 16 kbps, 22050 Hz.
+Runs as a systemd service in the background, and is easily configurable via any terminal interface.
 
-Project page: <https://github.com/MidnightMan325/broadcastify-cli>
+Tested and working on a Ubuntu desktop and a Raspberry Pi running RPI OS Lite.
 
 ---
 
@@ -27,16 +28,7 @@ sudo usermod -aG audio $USER
 sudo reboot
 ```
 
-**3. Check that the sound server is running**
-
-After rebooting, log back in and run:
-
-```bash
-pactl info | grep "Server Name"      # should mention PipeWire
-pactl list short sources             # should list your audio devices
-```
-
-**4. Download and run bcstream**
+**3. Download and run bcstream**
 
 ```bash
 git clone https://github.com/MidnightMan325/broadcastify-cli.git ~/bcstream
@@ -101,6 +93,7 @@ Hi-Fi raises the stream to **44100 Hz and 128 kbps** (still mono).
 
 > **Warning:** Broadcastify technically doesn't support a Hi-Fi stream. Only use it if you have a
 > high quality audio feed from the source.
+> Broadcastify may eventually catch on and restrict this somehow, someday. Use sparingly. 
 
 ### Multiple feeds
 
