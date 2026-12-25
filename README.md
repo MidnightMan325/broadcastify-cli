@@ -1,4 +1,5 @@
 # bcstream: Broadcastify streamer for Linux
+# **vibe-coded**
 
 Streams an audio input (scanner, USB sound card, mic) or the **monitor** of an output to a
 Broadcastify feed, in Broadcastify's recommended format: MP3, mono, 16 kbps, 22050 Hz.
